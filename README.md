@@ -1,4 +1,4 @@
-# Auto Evaluator for PUP SIS
+# Auto Evaluator for  SIS
 
 Auto Evaluator fills in rating choices on a professor’s evaluation form. You can change any answer afterward. You submit the evaluation through PUP SIS yourself.
 
